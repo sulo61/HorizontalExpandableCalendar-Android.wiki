@@ -91,3 +91,14 @@ example:
 public static final String[] NAME_OF_DAYS = new String[]{"SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"};
 ```
 ![lables](http://i.imgur.com/EdhPU76.png)
+
+- collapse behavior
+```
+file: java/.../common/Config.java
+line: 24 | public static final boolean SCROLL_TO_SELECTED_AFTER_COLLAPSE
+
+set true to collapse to selected date (if possible) and false to collapse to first week
+
+example:
+public static final boolean SCROLL_TO_SELECTED_AFTER_COLLAPSE = true;
+```
