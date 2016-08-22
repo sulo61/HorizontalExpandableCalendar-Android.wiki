@@ -45,18 +45,18 @@ public static final FirstDay FIRST_DAY_OF_WEEK = FirstDay.MONDAY;
 ```
 
 - cell background (weekend/non weekend)
-![alt tag](http://i.imgur.com/6yonGbr.png)
 ```
 file: java/.../common/Config.java
 line: 19 | public static final int CELL_WEEKEND_BACKGROUND
 line: 20 | public static final int CELL_NON_WEEKEND_BACKGROUND
 
-set background for weekend (1) and non weekend (2) days
+set background for weekendend (2) and non weekendend (1) days
 
 example:
 public static final int CELL_WEEKEND_BACKGROUND = Color.parseColor("#FFF9DB");
 public static final int CELL_NON_WEEKEND_BACKGROUND = Color.WHITE;
 ```
+![alt tag](http://i.imgur.com/6yonGbr.png)
 
 - cell text color (Month View)
 ```
