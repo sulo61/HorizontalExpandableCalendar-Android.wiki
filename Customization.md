@@ -32,3 +32,40 @@ example:
 private static final int RANGE_MONTHS_BEFORE_INIT = 1;
 private static final int RANGE_MONTHS_AFTER_INIT = 3;
 ```
+
+- first day of week
+```
+file: java/.../common/Config.java
+line: 18 |  public static final FirstDay FIRST_DAY_OF_WEEK
+
+set first day of week (Sunday/Monday)
+
+example:
+public static final FirstDay FIRST_DAY_OF_WEEK = FirstDay.MONDAY;
+```
+
+- cell background (weekend/non weekend)
+```
+file: java/.../common/Config.java
+line: 19 | public static final int CELL_WEEKEND_BACKGROUND
+line: 20 | public static final int CELL_NON_WEEKEND_BACKGROUND
+
+set background for weekend and non weekend days
+
+example:
+public static final int CELL_WEEKEND_BACKGROUND = Color.parseColor("#FFF9DB");
+public static final int CELL_NON_WEEKEND_BACKGROUND = Color.WHITE;
+```
+
+- cell text color (Month View)
+```
+file: java/.../common/Config.java
+line: 21 | public static final int CELL_TEXT_CURRENT_MONTH_COLOR
+line: 22 | public static final int CELL_TEXT_ANOTHER_MONTH_COLOR
+
+set text color for current month, past and future
+
+example:
+public static final int CELL_TEXT_CURRENT_MONTH_COLOR = Color.BLACK;
+public static final int CELL_TEXT_ANOTHER_MONTH_COLOR = Color.LTGRAY;
+```
