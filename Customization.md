@@ -72,14 +72,22 @@ public static final int CELL_TEXT_ANOTHER_MONTH_COLOR = Color.LTGRAY;
 ```
 ![dayTextColor](http://i.imgur.com/CjyA3L8.png)
 
-- day's labels
+- day label
 ```
 file: java/.../common/Config.java
 line: 23 | public static final boolean USE_DAY_LABELS
 
-set true or false
+set true (visible) or false (gone)
 
 example:
 public static final boolean USE_DAY_LABELS = true;
+
+file: java/.../commons/Constants.java
+line: 10 | public static final String[] NAME_OF_DAYS
+
+Day labels
+
+example:
+public static final String[] NAME_OF_DAYS = new String[]{"SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"};
 ```
 ![lables](http://i.imgur.com/EdhPU76.png)
