@@ -109,7 +109,7 @@ file: java/.../common/Constants.java
 line: 14 | public static final int ANIMATION_ALPHA_DURATION
 line: 15 | public static final int ANIMATION_SIZE_DURATION
 
-set animation duration values in milliseconds 
+set animation duration values in milliseconds, alpha for change opacity, size for change size (between month and week views)
 
 example:
 public static final int ANIMATION_ALPHA_DURATION = 300;
