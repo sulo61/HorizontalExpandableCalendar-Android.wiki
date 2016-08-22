@@ -56,7 +56,7 @@ example:
 public static final int CELL_WEEKEND_BACKGROUND = Color.parseColor("#FFF9DB");
 public static final int CELL_NON_WEEKEND_BACKGROUND = Color.WHITE;
 ```
-![alt tag](http://i.imgur.com/6yonGbr.png)
+![weekend](http://i.imgur.com/6yonGbr.png)
 
 - cell text color (Month View)
 ```
@@ -64,9 +64,10 @@ file: java/.../common/Config.java
 line: 21 | public static final int CELL_TEXT_CURRENT_MONTH_COLOR
 line: 22 | public static final int CELL_TEXT_ANOTHER_MONTH_COLOR
 
-set text color for current month, past and future
+set text color for current month (2), past (1) and future (3)
 
 example:
 public static final int CELL_TEXT_CURRENT_MONTH_COLOR = Color.BLACK;
 public static final int CELL_TEXT_ANOTHER_MONTH_COLOR = Color.LTGRAY;
 ```
+![dayTextColor](http://i.imgur.com/CjyA3L8.png)
