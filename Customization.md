@@ -71,3 +71,15 @@ public static final int CELL_TEXT_CURRENT_MONTH_COLOR = Color.BLACK;
 public static final int CELL_TEXT_ANOTHER_MONTH_COLOR = Color.LTGRAY;
 ```
 ![dayTextColor](http://i.imgur.com/CjyA3L8.png)
+
+- day's labels
+```
+file: java/.../common/Config.java
+line: 23 | public static final boolean USE_DAY_LABELS
+
+set true or false
+
+example:
+public static final boolean USE_DAY_LABELS = true;
+```
+![lables](http://i.imgur.com/EdhPU76.png)
