@@ -38,3 +38,25 @@ markSelected = findViewById(R.id.mark_selected_view);
 markCustom1 = findViewById(R.id.mark_custom1);
 markCustom2 = findViewById(R.id.mark_custom2);
 ```
+
+3.DayCellView setup (Additional)
+```
+java/.../view/cell/DayCellView.java
+
+!! some parameters like sizes must be set programmatically !!
+
+example:
+
+  private void setupCustom1Mark(int size) {
+    LayoutParams markCustomParams = (LayoutParams) markCustom1.getLayoutParams();
+    int markCustomPercentSize = (int) (size * Marks.MARK_CUSTOM1_SIZE_PROPORTION_TO_CELL);
+    markCustomParams.height = markCustomPercentSize;
+    markCustomParams.width = markCustomPercentSize;
+  }
+
+  private void setupCustom2Mark(int size) {
+    LayoutParams markCustomParams = (LayoutParams) markCustom2.getLayoutParams();
+    markCustomParams.height = (int) (size * Marks.MARK_CUSTOM2_HEIGHT_PROPORTION_TO_CELL);
+    markCustomParams.width = (int) (size * Marks.MARK_CUSTOM2_WIDTH_PROPORTION_TO_CELL);
+  }
+```
