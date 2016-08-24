@@ -58,6 +58,8 @@ java/.../view/cell/DayCellView.java
 Visibility:
 line: 117 | private void setMarkToView()
 
+Remember to set mark visibility from MarkSetup
+
 (Additionally)
 some parameters like sizes must be set programmatically
 
