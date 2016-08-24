@@ -48,7 +48,7 @@ java/.../model/MarkSetup.java
 Mark's flags, about them visibility, getters setters
 ```
 
-4.DayCellView Setup (Important)
+4. DayCellView Setup (Important)
 ```
 java/.../view/cell/DayCellView.java
 
