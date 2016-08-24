@@ -19,7 +19,7 @@ Custom 1 / Custom 2: refreshCustomMark()
 to Add or Remove custom mark call refreshCustomMark() with correct parameters
 dateTime is cell date
 customMarks is enum, which mark edit
-mark is boolean to set mark available or not
+mark is boolean to set mark visible or not
 ```
 
 
