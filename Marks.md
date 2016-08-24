@@ -23,6 +23,17 @@ remember to set ID
 set here margins, paddings and gravity (Frame Layout)
 ```
 
+MarkSetup
+```
+java/.../model/MarkSetup.java
+
+Mark's flags visibility
+
+(Important)
+line: 69 | public boolean canBeDeleted()
+Add here negation mark's flag, it's triggered to remove useless Mark's Objects
+```
+
 DayCellView Bind
 ```
 java/.../view/cell/DayCellView.java
@@ -40,19 +51,7 @@ markCustom1 = findViewById(R.id.mark_custom1);
 markCustom2 = findViewById(R.id.mark_custom2);
 ```
 
-
-MarkSetup
-```
-java/.../model/MarkSetup.java
-
-Mark's flags visibility
-
-(Important)
-line: 69 | public boolean canBeDeleted()
-Add here negation mark's flag, it's triggered to remove useless Mark's Objects
-```
-
-DayCellView Setup (Important)
+DayCellView Setup
 ```
 java/.../view/cell/DayCellView.java
 
