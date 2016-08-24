@@ -7,7 +7,7 @@ Current in module there are 4 example marks.
 ![marks1](http://i.imgur.com/nuLYc2n.png)
 
 ## Edit
-1. XML
+XML
 ```
 res/layout/mark_cell_view.xml
 
@@ -23,7 +23,7 @@ remember to set ID
 set here margins, paddings and gravity (Frame Layout)
 ```
 
-2. DayCellView Bind
+DayCellView Bind
 ```
 java/.../view/cell/DayCellView.java
 
@@ -41,14 +41,18 @@ markCustom2 = findViewById(R.id.mark_custom2);
 ```
 
 
-3. MarkSetup
+MarkSetup
 ```
 java/.../model/MarkSetup.java
 
-Mark's flags, about them visibility, getters setters
+Mark's flags visibility
+
+(Important)
+line: 69 | public boolean canBeDeleted()
+Add here negation mark's flag, it's triggered to remove useless Mark's Objects
 ```
 
-4. DayCellView Setup (Important)
+DayCellView Setup (Important)
 ```
 java/.../view/cell/DayCellView.java
 
