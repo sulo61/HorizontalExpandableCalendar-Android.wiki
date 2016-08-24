@@ -20,6 +20,8 @@ res/drawable/mark_custom1.xml
 res/drawable/mark_custom2.xml
 
 remember to set ID
+
+set here margins, paddings and gravity (Frame Layout)
 ```
 
 2. DayCellView Bind
