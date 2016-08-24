@@ -5,8 +5,20 @@ Current in module there are 4 example marks.
 - Custom 2 (Green rectangle)
 
 ![marks1](http://i.imgur.com/nuLYc2n.png)
+## Add / Remove Mark
+```
+java/.../common/Marks.java
 
-## Edit
+enum CustomMarks define Custom 1 and Custom 2
+
+There are specific methods for:
+Today mark: markToday()
+Selected mark: refreshMarkSelected()
+Custom 1 / Custom 2: refreshCustomMark()
+```
+
+
+## Edit View
 XML
 ```
 res/layout/mark_cell_view.xml
