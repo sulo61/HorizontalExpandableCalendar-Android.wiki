@@ -1,1 +1,7 @@
-marks
+Current in module there are 4 marks.
+- Today (Purple ring)
+- Selected day (Black circle)
+- Custom 1 (Red dot)
+- Custom 2 (Green rectangle)
+
+![marks1](http://i.imgur.com/nuLYc2n.png)
