@@ -1,4 +1,4 @@
-Current in module there are 4 marks.
+Current in module there are 4 example marks.
 - Today (Purple ring)
 - Selected day (Black circle)
 - Custom 1 (Red dot)
