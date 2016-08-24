@@ -7,7 +7,6 @@ Current in module there are 4 example marks.
 ![marks1](http://i.imgur.com/nuLYc2n.png)
 
 ## Edit
-
 1. XML
 ```
 res/layout/mark_cell_view.xml
@@ -41,11 +40,23 @@ markCustom1 = findViewById(R.id.mark_custom1);
 markCustom2 = findViewById(R.id.mark_custom2);
 ```
 
-3.DayCellView setup (Additional)
+
+3. MarkSetup
+```
+java/.../model/MarkSetup.java
+
+Mark's flags, about them visibility, getters setters
+```
+
+4.DayCellView Setup (Important)
 ```
 java/.../view/cell/DayCellView.java
 
-!! some parameters like sizes must be set programmatically !!
+Visibility:
+line: 117 | private void setMarkToView()
+
+(Additionally)
+some parameters like sizes must be set programmatically
 
 example:
 
