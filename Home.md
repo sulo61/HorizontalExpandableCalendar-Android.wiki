@@ -11,7 +11,7 @@ It's important to define size of calendar, to correct calculations each part of 
 
 top_container_height (1)
 center_container_expanded_height (2)
-exp:bottom_container_height (3)
+bottom_container_height (3)
 ```
 
 ![main](http://i.imgur.com/VPhWoHP.png)
