@@ -2,6 +2,8 @@
 
 ### Fixed auto scroll in week view if first day of week is sunday
 
+changes:
+
 ````
 Utils.java
 Line 78
