@@ -1,3 +1,17 @@
+## 1.1.6 -> 1.1.7
+
+### Fixed refreshing title on select day
+
+[changes](https://github.com/sulo61/HorizontalExpandableCalendar-Android/commit/5ed1efe0e029799d13a9fac2bc6d89b619727de1)
+
+
+## 1.1.5 -> 1.1.6
+
+### Fixed week position calculation, for Sunday as first day of week (again), some other fixes
+
+[changes](https://github.com/sulo61/HorizontalExpandableCalendar-Android/commit/6829e53f26c9c1992a79c90e39dea99c878782fd)
+
+
 ## 1.1.4 -> 1.1.5
 
 ### Fixed week position calculation, for Sunday as first day of week
