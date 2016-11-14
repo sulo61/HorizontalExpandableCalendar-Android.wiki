@@ -1,3 +1,10 @@
+## 1.1.7 -> 1.1.8
+
+### Fixed animation distance, missing brackets
+
+[changes](https://github.com/sulo61/HorizontalExpandableCalendar-Android/commit/343b2f5dec49354a58c468dd8750a4e6c62130a5)
+
+
 ## 1.1.6 -> 1.1.7
 
 ### Fixed refreshing title on select day
