@@ -1,3 +1,10 @@
+## 1.1.8 -> 1.1.9
+
+### Fixed timezone
+
+[changes](https://github.com/sulo61/HorizontalExpandableCalendar-Android/commit/6f89fed2cfa9da79be288d96a742c699f1ec2910)
+
+
 ## 1.1.7 -> 1.1.8
 
 ### Fixed animation distance, missing brackets
