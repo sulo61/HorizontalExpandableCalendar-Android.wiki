@@ -1,3 +1,17 @@
+## 1.1.9 -> 1.2.0
+
+### Fixed calculating dates on expand and on collapse
+### Add some xml attributes
+### Few fixes in day cell view
+### Change days names to PL
+### Change range of previous and next months
+### Null checks
+### Recalculating width and height when calendar comes from gone to visible
+### Add some usefull methods to check if calendar is expanded and to perform expand/collapse
+
+[changes](https://github.com/sulo61/HorizontalExpandableCalendar-Android/commit/e74be5802d33fceb3d195848937f1613dda3a008)
+
+
 ## 1.1.8 -> 1.1.9
 
 ### Fixed timezone
