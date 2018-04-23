@@ -4,6 +4,7 @@ It's important to define size of calendar, to correct calculations each part of 
 ```
  <com.mikesu.horizontalexpcalendar.HorizontalExpCalendar
         ...
+        exp:expanded="true"
         exp:bottom_container_height="40dp"
         exp:center_container_expanded_height="250dp"
         exp:top_container_height="50dp"/>
